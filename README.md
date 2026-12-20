@@ -19,7 +19,7 @@ Dynamixel 하드웨어 제어부터 ROS 2 센서 노드, 시뮬레이션까지 �
 | Vision | Intel RealSense, GraspNet-baseline, SAM2, Open3D, ChArUco 핸드-아이 캘리브레이션 |
 | Sensor | PaXini PX-6AX GEN3 촉각센서, 초음파 센서 |
 | Embedded | ATmega128, Arduino |
-| AI | Keras, LightGBM / scikit-learn (시계열 예측) |
+| AI | LeRobot ACT (모방학습), Keras, LightGBM / scikit-learn |
 | Design | 3D CAD |
 
 ---
@@ -30,7 +30,7 @@ Dynamixel 하드웨어 제어부터 ROS 2 센서 노드, 시뮬레이션까지 �
 |---|---|---|---|
 | **HMD 기반 6-DOF 듀얼암 원격 제어** (한이음 드림업 · 우수논문상) | UE5 → UDP → 14축 Dynamixel, Unwrap, 가상 방어벽, EMA | 진행 중 | [repo](https://github.com/qwer7996/hmd-dual-arm-teleoperation) · [문서](projects/01_hmd-dual-arm-teleoperation.md) |
 | **양팔 키프레임 모션 제어 + Three.js 3D 시뮬레이터** | Dynamixel SDK, Three.js | 진행 중 | [repo](https://github.com/qwer7996/hmd-dual-arm-teleoperation/tree/main/motion) · [문서](projects/02_dual-arm-motion-control.md) |
-| **촉각센서 데이터 파이프라인 · VR 시연 데이터** (프로젝트형 일경험) | PaXini, CSV/HDF5 녹화, 센서 마운트 CAD | 진행 중 | [repo](https://github.com/qwer7996/hmd-dual-arm-teleoperation/tree/main/tactile) · [문서](projects/03_tactile-grasp-work-experience.md) |
+| **VR 양팔 로봇 모방학습 교육 콘텐츠** (프로젝트형 일경험 · (주)삼우이머션) | Meta Quest 3, Isaac Sim, SO-ARM-101, LeRobot ACT · 데이터셋 구축 담당 | 완료 | [문서](projects/03_tactile-grasp-work-experience.md) |
 | **적응형 다중 시점 파지** (KRoC 2027 1저자 투고) | GraspNet, 평행 접촉각, 시점 선택 · 성공률 75 % (고정 5시점 50 %), 인식 시간 −53 % | 심사 중 | [repo](https://github.com/qwer7996/adaptive-multiview-grasping) · [문서](projects/04_multiview-grasp-paper.md) |
 | **열화상 AI 수상태양광 결함 판별 로봇** (초광역 아이디어톤 우수상) | AI-로봇 시스템 설계 | 완료 | [문서](projects/05_superregional-ideathon.md) |
 | **제조 설비 전력 예측** (산업형 AI 교육 팀 프로젝트) | LightGBM, 시계열 | 완료 | [repo](https://github.com/shin-01-git/manufacturing-AI) · [문서](projects/06_manufacturing-power-forecast.md) |
@@ -55,7 +55,7 @@ Dynamixel 하드웨어 제어부터 ROS 2 센서 노드, 시뮬레이션까지 �
 
 - **RECS 동의대학교 인공지능로봇연구소** 학부연구생 (2025.11 ~ 현재)
 - **ICT 한이음 드림업** 프로젝트 참여 (2026)
-- **프로젝트형 일경험** — VR 기반 6축 협동로봇 원격 조작 및 직무훈련 콘텐츠 개발 (2026)
+- **미래내일 프로젝트형 일경험** — (주)삼우이머션, VR 기반 6축 협동로봇 원격 조작 및 직무훈련 콘텐츠 개발 (2026.06 ~ 08, 데이터셋 구축 담당)
 - **제조 산업 특화 산업형 AI 교육** 수료 (2026.10)
 - 동의로봇작업단 활동
 
