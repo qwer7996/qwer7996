@@ -31,7 +31,7 @@ Dynamixel 하드웨어 제어부터 ROS 2 센서 노드, 시뮬레이션까지 �
 | **HMD 기반 6-DOF 듀얼암 원격 제어** (한이음 드림업 · 우수논문상) | UE5 → UDP → 14축 Dynamixel, Unwrap, 가상 방어벽, EMA | 진행 중 | [repo](https://github.com/qwer7996/hmd-dual-arm-teleoperation) · [문서](projects/01_hmd-dual-arm-teleoperation.md) |
 | **양팔 키프레임 모션 제어 + Three.js 3D 시뮬레이터** | Dynamixel SDK, Three.js | 진행 중 | [repo](https://github.com/qwer7996/hmd-dual-arm-teleoperation/tree/main/motion) · [문서](projects/02_dual-arm-motion-control.md) |
 | **촉각센서 데이터 파이프라인 · VR 시연 데이터** (프로젝트형 일경험) | PaXini, CSV/HDF5 녹화, 센서 마운트 CAD | 진행 중 | [repo](https://github.com/qwer7996/hmd-dual-arm-teleoperation/tree/main/tactile) · [문서](projects/03_tactile-grasp-work-experience.md) |
-| **적응형 다중 시점 파지** (KRoC 2027 1저자 투고) | GraspNet, 평행 접촉각, 시점 선택 · 성공률 75 % (고정 5시점 50 %), 인식 시간 −53 % | 심사 중 | [문서](projects/04_multiview-grasp-paper.md) |
+| **적응형 다중 시점 파지** (KRoC 2027 1저자 투고) | GraspNet, 평행 접촉각, 시점 선택 · 성공률 75 % (고정 5시점 50 %), 인식 시간 −53 % | 심사 중 | [repo](https://github.com/qwer7996/adaptive-multiview-grasping) · [문서](projects/04_multiview-grasp-paper.md) |
 | **열화상 AI 수상태양광 결함 판별 로봇** (초광역 아이디어톤 우수상) | AI-로봇 시스템 설계 | 완료 | [문서](projects/05_superregional-ideathon.md) |
 | **제조 설비 전력 예측** (산업형 AI 교육 팀 프로젝트) | LightGBM, 시계열 | 완료 | [repo](https://github.com/shin-01-git/manufacturing-AI) · [문서](projects/06_manufacturing-power-forecast.md) |
 | **Ball & Beam PID 제어** (모션제어시스템 팀 과제) | Dynamixel, Arduino, PID | 완료 | [repo](https://github.com/mc25221849-tech/motion_project) · [문서](projects/07_ball-and-beam-pid.md) |
@@ -65,6 +65,7 @@ Dynamixel 하드웨어 제어부터 ROS 2 센서 노드, 시뮬레이션까지 �
 
 | 저장소 | 내용 |
 |---|---|
+| [adaptive-multiview-grasping](https://github.com/qwer7996/adaptive-multiview-grasping) | 적응형 다중 시점 파지 (KRoC 2027 1저자) · ROS 2 · 핸드-아이 캘리브레이션 |
 | [hmd-dual-arm-teleoperation](https://github.com/qwer7996/hmd-dual-arm-teleoperation) | HMD 기반 듀얼암 원격 제어 · 모션 · 시뮬레이터 · 촉각 |
 | [Robot-AI](https://github.com/qwer7996/Robot-AI) | 로봇인공지능 실습 (Keras) |
 | [ai-programming-study](https://github.com/qwer7996/ai-programming-study) | Python·AI 프로그래밍 학습 기록 |

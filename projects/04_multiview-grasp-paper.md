@@ -1,4 +1,6 @@
-# 파지 기반 선택적 관측을 이용한 적응형 다중 시점 파지
+# Adaptive Multi-View Grasping (파지 기반 선택적 관측)
+
+> 코드: https://github.com/qwer7996/adaptive-multiview-grasping
 
 > **오지훈**(1저자), 이동섭, 옥승호 — 제22회 한국로봇종합학술대회(KRoC 2027) 투고 · 로봇학회논문지 동시 제출 · 심사 중
 
